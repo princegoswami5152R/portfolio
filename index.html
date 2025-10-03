@@ -145,6 +145,15 @@
         .testimonial-card:hover {
             transform: translateY(-10px);
         }
+        .project-icon {
+            width: 40px;
+            height: 40px;
+            margin: 0 auto 8px;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover .project-icon {
+            transform: scale(1.2);
+        }
     </style>
 </head>
 <body>
@@ -209,17 +218,26 @@
             <h2 class="text-4xl font-bold text-center hero-text mb-12">My Projects</h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div class="project-card bg-gray-900 p-6 rounded-lg">
-                    <img src="https://source.unsplash.com/random/400x300?gaming" alt="Ucoverse" class="w-full h-48 object-cover rounded-md">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm4-8h-3V9h-2v3H8l4 4 4-4z" fill="#ff0066"/>
+                    </svg>
+                    <img src="https://lh3.googleusercontent.com/a/ACg8ocKjOOv-pNASGxECpFVVDkWT2Jr6wJz-OBnvGzdpqjZaF7lmImk=s192-c" alt="Ucoverse" class="w-full h-48 object-cover rounded-md">
                     <h3 class="text-2xl font-semibold mt-4 text-pink-400">Ucoverse</h3>
                     <p class="text-gray-300 mt-2">A dynamic platform for the gaming community, connecting gamers through interactive features and events. Built with HTML, CSS, and Python.</p>
                 </div>
                 <div class="project-card bg-gray-900 p-6 rounded-lg">
-                    <img src="https://source.unsplash.com/random/400x300?map" alt="Campus Quest" class="w-full h-48 object-cover rounded-md">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92c-.5.51-.86.97-1.04 1.69-.08.32-.13.68-.13 1.14h-2v-.5c0-.83.36-1.55.86-2.06l1.17-1.19c.28-.28.44-.67.44-1.06 0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5H9c0-1.66 1.34-3 3-3s3 1.34 3 3c0 .66-.27 1.26-.7 1.69z" fill="#00ccff"/>
+                    </svg>
+                    <img src="data:image/jpeg;base64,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" alt="Campus Quest" class="w-full h-48 object-cover rounded-md">
                     <h3 class="text-2xl font-semibold mt-4 text-blue-400">Campus Quest</h3>
                     <p class="text-gray-300 mt-2">A campus map application to help students navigate their university with ease. Developed using HTML, CSS, and Python.</p>
                 </div>
                 <div class="project-card bg-gray-900 p-6 rounded-lg">
-                    <img src="https://source.unsplash.com/random/400x300?portfolio" alt="Portfolio Developer" class="w-full h-48 object-cover rounded-md">
+                    <svg class="project-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 3v18h18V3H3zm16 16H5V5h14v14zM7 7h10v2H7V7zm0 4h10v2H7v-2zm0 4h7v2H7v-2z" fill="#ffcc00"/>
+                    </svg>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Doctor_Strange_MCU_logo.webp" alt="Portfolio Developer" class="w-full h-48 object-contain rounded-md bg-gray-800">
                     <h3 class="text-2xl font-semibold mt-4 text-yellow-400">Portfolio Developer</h3>
                     <p class="text-gray-300 mt-2">A personal portfolio website showcasing my skills and projects with vibrant animations and a modern UI, built with HTML and CSS.</p>
                 </div>
@@ -234,11 +252,11 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="testimonial-card bg-gray-800 p-6 rounded-lg">
                     <p class="text-gray-300">"Prince's dedication and curiosity make him a standout student. His work on Ucoverse was impressive!"</p>
-                    <p class="mt-4 text-pink-400 font-semibold">[Mentor Name]</p>
+                    <p class="mt-4 text-pink-400 font-semibold">Kushagra Rajput</p>
                 </div>
                 <div class="testimonial-card bg-gray-800 p-6 rounded-lg">
                     <p class="text-gray-300">"Prince's consistent effort and creative approach shine in his projects. Campus Quest is a game-changer!"</p>
-                    <p class="mt-4 text-blue-400 font-semibold">[Peer Name]</p>
+                    <p class="mt-4 text-blue-400 font-semibold">Saksham Vijay</p>
                 </div>
             </div>
         </div>
@@ -292,14 +310,14 @@
         gsap.from(".animate-hero", {
             opacity: 0,
             y: 100,
-            duration: 2,
+            duration: 2.2,
             ease: "power4.out"
         });
 
         // Navbar animation
         gsap.from("nav", {
             y: -100,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
         });
 
@@ -312,7 +330,7 @@
             opacity: 0,
             y: 50,
             stagger: 0.3,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
         });
 
@@ -325,8 +343,8 @@
             opacity: 0,
             scale: 0.8,
             stagger: 0.2,
-            duration: 1.2,
-            ease: "back.out(1.5)"
+            duration: 1.3,
+            ease: "back.out(1.4)"
         });
 
         // Projects animation
@@ -338,8 +356,21 @@
             opacity: 0,
             y: 50,
             stagger: 0.2,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
+        });
+
+        // Project icons animation
+        gsap.from(".project-icon", {
+            scrollTrigger: {
+                trigger: "#projects",
+                start: "top 80%",
+            },
+            opacity: 0,
+            scale: 0,
+            stagger: 0.2,
+            duration: 1.3,
+            ease: "elastic.out(1, 0.5)"
         });
 
         // Testimonials animation
@@ -351,7 +382,7 @@
             opacity: 0,
             y: 50,
             stagger: 0.2,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
         });
 
@@ -363,7 +394,7 @@
             },
             opacity: 0,
             y: 50,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
         });
 
@@ -375,7 +406,7 @@
             },
             opacity: 0,
             y: 30,
-            duration: 1.2,
+            duration: 1.3,
             ease: "power4.out"
         });
 
@@ -397,13 +428,13 @@
         // Particles.js for hero section
         particlesJS('particles-js', {
             particles: {
-                number: { value: 120, density: { enable: true, value_area: 800 } },
+                number: { value: 150, density: { enable: true, value_area: 800 } },
                 color: { value: ['#ff0066', '#00ccff', '#ffcc00'] },
                 shape: { type: 'circle' },
-                opacity: { value: 0.5, random: true },
+                opacity: { value: 0.6, random: true },
                 size: { value: 3, random: true },
                 line_linked: { enable: true, distance: 150, color: '#ffffff', opacity: 0.4, width: 1 },
-                move: { enable: true, speed: 4, direction: 'none', random: false }
+                move: { enable: true, speed: 5, direction: 'none', random: false }
             },
             interactivity: {
                 detect_on: 'canvas',
